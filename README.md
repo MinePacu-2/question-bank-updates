@@ -1,3 +1,12 @@
-# Updates
+# 문제은행
 
-Encrypted update files. Open the setup program to install them.
+## 사용 설명서
+
+- [학습자 사용 설명서](manual/learner.md)
+- [관리자 사용 설명서](manual/admin.md)
+
+설명서 그림의 회색 상자는 내용을 가린 부분입니다.
+
+## 업데이트
+
+업데이트는 설정 실행기에서 받습니다. 서버 PC에서 설정 실행기를 열고 **시스템 업데이트 → 새 버전 확인 → 다운로드**를 누르세요. Releases의 파일은 암호화되어 있어 직접 내려받아 열 수 없습니다.
