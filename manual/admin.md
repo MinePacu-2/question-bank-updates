@@ -15,6 +15,7 @@
 |---|---|
 | PDF나 사진으로 문제를 만들고 싶다 | [새 변환](admin/import.md) |
 | 정답이나 오타를 고치고 싶다 | [게시한 세트 고치기](admin/publish.md#5-게시한-세트-고치기) |
+| 확인할 문항이 수백 개다 | [AI로 비교하고 한 번에 확인](admin/ai-compare.md) |
 | 문제에 그림을 넣고 싶다 | [그림 잘라 넣기](admin/review.md#4-그림-잘라-넣기) |
 | 일부 문항만 과제로 내고 싶다 | [출제 링크](admin/assignments.md) |
 | 세트를 잠깐 안 보이게 하고 싶다 | [숨기기](admin/quizzes.md#숨기기와-순서-바꾸기) |
@@ -42,6 +43,7 @@
 
 - [새 변환](admin/import.md): 작업 목록, 환경 점검, 파일 올리기
 - [문항 검토와 편집](admin/review.md): 정답 교정, 해설, 그림
+- [AI로 원본과 비교하고 한 번에 확인하기](admin/ai-compare.md): 스캔한 문항이 많을 때
 - [전체 문항 AI 처리](admin/ai-batch.md): 글자 교정과 그림 자르기를 한꺼번에
 - [검사, 미리보기, 게시](admin/publish.md): 게시 취소와 업데이트 포함
 - [개정판 올리기](admin/edition.md): 새 원본으로 바꾸기
